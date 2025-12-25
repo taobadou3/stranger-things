@@ -1,0 +1,7 @@
+{
+  "name": "Christmas Tree Magic",
+  "description": "A 3D interactive Christmas experience using Three.js and MediaPipe for hand gesture control.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
